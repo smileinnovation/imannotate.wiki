@@ -1,1 +1,1 @@
-Mady by [Smile] with ❤️ in Europe 🇪🇺
+Mady by [Smile](http://smile.eu) with ❤️ in Europe 🇪🇺
