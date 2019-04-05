@@ -19,5 +19,5 @@ Additionally you can already add member which will be able to annotate pictures 
 
 Hit save and go back to the Dashboard by clicking `Home` to see your project.
  
-![](https://cl.ly/a71e0a693e25/%255Bf24f054fd8dace8eeba42ca2b0743d22%255D_Login%252520and%252520create%252520project.gif)
+<a href="https://cl.ly/a71e0a693e25" target="_blank"><img src="https://d1czrtm2mp3lak.cloudfront.net/items/3B1k2N262f0X0n1v2q1u/%5Bf24f054fd8dace8eeba42ca2b0743d22%5D_Login+and+create+project.gif" style="display: block;height: auto;width: 100%;"/></a>
 
