@@ -19,7 +19,7 @@ Additionally, you can already add member which will be able to annotate pictures
 
 Hit save and go back to the Dashboard by clicking `Home` to see your project.
  
-![](https://cl.ly/c8cb894c479b/Login%252520and%252520create%252520project.gif)
+![](https://cl.ly/2135daf7e8c3/Login%252520and%252520create%252520project.gif)
 
 ## Annotate
 
